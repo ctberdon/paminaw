@@ -2,7 +2,7 @@
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Subtitle Reader – Read Aloud by Paminaw | Help</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f6faf8;color:#153739;font:17px/1.6 system-ui,sans-serif}header{background:#10383a;color:white;padding:48px 24px}main,header div{max-width:760px;margin:auto}main{padding:24px 22px 72px}h1,h2{letter-spacing:-.035em;line-height:1.15}h1{font-size:clamp(36px,6vw,56px);margin:18px 0 8px}h2{margin:32px 0 12px}p{margin:6px 0 16px}header p{color:#72f2be;font-size:20px}a{color:#08654f;font-weight:600}summary{font-weight:650;cursor:pointer;padding:12px 0}details{border-bottom:1px solid #cbddd6}footer{margin-top:40px;font-size:14px}li{padding-bottom:8px}
+*{box-sizing:border-box}body{margin:0;background:#f6faf8;color:#153739;font:17px/1.6 system-ui,sans-serif}header{background:#10383a;color:white;padding:48px 24px}main,header div{max-width:760px;margin:auto}main{padding:24px 22px 72px}h1,h2{letter-spacing:-.035em;line-height:1.15}h1{font-size:clamp(36px,6vw,56px);margin:18px 0 8px}h2{margin:32px 0 12px}p{margin:6px 0 16px}header p{color:#72f2be;font-size:20px}a{color:#08654f;font-weight:600}summary{font-weight:650;cursor:pointer;padding:12px 0}details{border-bottom:1px solid #cbddd6}footer{margin-top:40px;font-size:14px}li{padding-bottom:8px}body{overflow-wrap:anywhere}
 .support{margin-top:32px;padding:20px 22px;background:#e3f5ed;border-radius:14px}
 .support h2{margin:0 0 10px;font-size:22px}
 .support a{display:inline-block;background:#10383a;color:white;border-radius:9px;padding:10px 16px;text-decoration:none}
@@ -14,7 +14,7 @@
 #changes article:target{background:#e3f5ed;padding:16px;border-radius:12px}
 header a{color:#86f6cd;text-underline-offset:4px}
 </style>
-<header><div><img width="68" height="68" alt="" src="icon.png"><h1>Subtitle Reader</h1><p>Read Aloud by Paminaw</p>Listen to English subtitles on nine streaming services in desktop Chrome.<p><a href="#supported">Supported sites</a> · <a href="#changes">What’s new</a></p></div></header>
+<header><div><img width="68" height="68" alt="" src="icon.png"><h1>Subtitle Reader</h1><p>Read Aloud by Paminaw</p>With v2.0.0, listen to English subtitles on 12 streaming services and compatible video websites in desktop Chrome.<p><a href="#supported">Supported sites</a> · <a href="#changes">What’s new</a></p></div></header>
 <main>
 <h2>Start listening</h2>
 <ol><li>Open a video, movie or episode. Choose English subtitles in the player. You can also use English auto-translation where YouTube offers it.</li>
@@ -31,16 +31,31 @@ header a{color:#86f6cd;text-underline-offset:4px}
 <li><a href="https://www.viki.com/">Rakuten Viki</a> · www.viki.com</li>
 <li><a href="https://www.iq.com/">iQIYI</a> · www.iq.com</li>
 <li><a href="https://wetv.vip/">WeTV</a> · wetv.vip</li>
-<li><a href="https://www.bilibili.tv/">Bilibili International</a> · www.bilibili.tv</li></ul>
-<p>On YouTube, choose English captions or Auto-translate to English when available. On the other eight sites, you can also load a matching subtitle file. Availability varies by title, region and subscription.</p>
+<li><a href="https://www.bilibili.tv/">Bilibili International</a> · www.bilibili.tv</li>
+<li><a href="https://www.primevideo.com/">Prime Video</a> · www.primevideo.com</li>
+<li><a href="https://www.hbomax.com/">HBO Max</a> · www.hbomax.com and play.hbomax.com</li>
+<li><a href="https://tv.apple.com/">Apple TV</a> · tv.apple.com</li></ul>
+<p>Prime Video, Apple TV and HBO Max are included in v2.0.0. For Prime Video, use the standalone site. Videos on Amazon shopping pages are outside Paminaw’s site access.</p>
+<p>On YouTube, choose English captions or Auto-translate to English when available. On the other 11 sites, you can also load a matching subtitle file. Availability varies by title, region and subscription.</p>
 <p><a href="#guide">Setup and voice settings</a> · <a href="#troubleshooting">Troubleshooting</a> · <a href="#changes">Version history</a></p>
 </section>
+<h2 id="other-sites">Use another video website</h2>
+<ol><li>Play a video in a desktop Chrome tab. Enable English captions.</li>
+<li>Open Paminaw, check the website address and choose <b>Enable on this website</b>. Choose <b>Read aloud</b> to begin. Each additional site starts with local speech.</li>
+<li>On later visits open the popup or use the shortcut to start. To remove a site and its preferences, choose <b>Timing &amp; settings → Forget this website</b>.</li></ol>
+<p>This works with standard HTML video players that expose an active caption track in the main page. If no text is detected, load a matching SRT, VTT, ASS or SSA file. Embedded frames, image-only subtitles and proprietary players can limit support.</p>
 <h2 id="guide">Voice settings</h2>
 <p>Choose <b>Preview</b> to hear a sample. Use <b>More voices</b> for setup tips and <b>Refresh voices</b> to check for new voices. Google Natural voices appear when Chrome provides them.</p>
 <p>Automatic uses local speech. Google online voices are off by default. If you allow and select one, Chrome sends each spoken line to Google, including lines from subtitle files. To stop this, select <b>Google online</b> and turn it off.</p>
 <h2>Set the balance</h2>
 <p>Voice speed changes how fast the captions are spoken. Video speed limits playback while the voice is reading. The default is 0.65×. If the next subtitle arrives early, the player may briefly pause.</p>
 <p>Video volume defaults to a quarter of the current level during speech. Choose Voice only for a silent background or No change to keep the soundtrack at its original level.</p>
+<h2>Timing &amp; settings</h2>
+<p>Choose <b>Smart</b> under video speed for less slowdown on short lines and more time for longer ones. Paminaw estimates speaking time from the word count and voice speed, and uses cue timing when available.</p>
+<p>Move <b>Narration timing</b> toward Earlier if speech is late, or Later if speech starts too soon. Adjust up to five seconds in quarter-second steps. Earlier timing requires upcoming cues from a file or player track. On-screen captions can only be delayed. Reset returns to zero.</p>
+<p>Enable separate settings before changing a built-in site’s voice, speed, volume, timing or filters. Turn the option off to use the shared defaults again. Additional sites always have separate settings. Permission for Google online voices applies across sites.</p>
+<p>Sound filtering skips common cues such as [Applause]. The English filter uses track information and Chrome’s language estimates. If a line is skipped incorrectly, turn off the corresponding filter. Paminaw does not translate dialogue.</p>
+<p>Start or stop reading with Ctrl+Shift+Y (Command+Shift+Y on Mac) when assigned. Check the popup for your shortcut or enter <b>chrome://extensions/shortcuts</b> in Chrome to change it.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <details open><summary>I see subtitles but hear nothing</summary><p>Reload the video tab after installing or updating. Check that an English speech voice is installed on your device and restart Chrome if needed. Play the video and select Read aloud again. On Crunchyroll, try reselecting the English track. Subtitles that are part of the video image may be unreadable.</p></details>
 <details><summary>Can I use my own subtitles?</summary><p>On supported services other than YouTube, choose a matching English SRT, VTT, ASS or SSA file under 4 MB. Use player captions switches back to the player. Select the correct file for each episode. Files with different opening credits can drift out of sync.</p></details>
@@ -48,8 +63,9 @@ header a{color:#86f6cd;text-underline-offset:4px}
 <details><summary>Do I need a subscription?</summary><p>Paminaw requires no account. Your streaming service may require its own account or subscription. The extension does not provide access to videos or translate speech.</p></details>
 <section id="changes" aria-labelledby="release-title">
 <h2 id="release-title">What’s new</h2>
-<p>From version 1.8.2, select <b>What’s new</b> in the popup to jump to your version. You can also find the installed version under <b>Details</b> on Chrome’s Manage Extensions page. Updates may reach you at different times.</p>
-<article id="version-1.8.2"><h3>v1.8.2 · Release notes and optional support</h3>
+<p>From version 2.0.0, select <b>What’s new</b> in the popup to jump to your version. You can also find the installed version under <b>Details</b> on Chrome’s Manage Extensions page. Updates may reach you at different times.</p>
+<article id="version-2.0.0"><h3>v2.0.0 · More players and smarter timing</h3>
+<p>Read English subtitles on Prime Video, Apple TV and HBO Max. <a href="#other-sites">Enable other video websites</a> individually. Try Smart speed, adjust narration timing, save site settings and use a keyboard shortcut. Sound cue and language filters help keep the focus on dialogue.</p>
 <p>The popup shows your installed version and links to these notes. Choose <b>Supported sites</b> for the full list and setup guide. <b>Support Paminaw</b> opens PayPal in a new tab for an optional contribution. All features stay free.</p></article>
 <article id="version-1.8.1.1"><h3>v1.8.1.1 · Four more services and voice previews</h3>
 <p>Read subtitles on Rakuten Viki, iQIYI, WeTV and Bilibili International. Preview a voice, refresh the list and find setup tips under More voices. If your saved voice loads late, Paminaw can switch back automatically. Google online voices are optional and off by default. With an online voice selected, Chrome sends spoken lines to Google.</p></article>
