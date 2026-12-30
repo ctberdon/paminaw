@@ -8,25 +8,56 @@
 .support a{display:inline-block;background:#10383a;color:white;border-radius:9px;padding:10px 16px;text-decoration:none}
 .support a:hover{text-decoration:underline}
 .support a:focus-visible{outline:3px solid #08654f;outline-offset:3px}
+#changes article{padding:16px 0;border-top:1px solid #cbddd6;scroll-margin-top:18px}
+#changes h3{font-size:18px;margin:0 0 6px}
+#changes article p{margin:0}
+#changes article:target{background:#e3f5ed;padding:16px;border-radius:12px}
+header a{color:#86f6cd;text-underline-offset:4px}
 </style>
-<header><div><img width="68" height="68" alt="" src="icon.png"><h1>Subtitle Reader</h1><p>Read Aloud by Paminaw</p>Listen to English subtitles while you watch YouTube, Netflix, Crunchyroll, Disney+ or Viu in desktop Chrome.</div></header>
+<header><div><img width="68" height="68" alt="" src="icon.png"><h1>Subtitle Reader</h1><p>Read Aloud by Paminaw</p>Listen to English subtitles on nine streaming services in desktop Chrome.<p><a href="#supported">Supported sites</a> · <a href="#changes">What’s new</a></p></div></header>
 <main>
 <h2>Start listening</h2>
 <ol><li>Open a video, movie or episode. Choose English subtitles in the player. You can also use English auto-translation where YouTube offers it.</li>
 <li>Click the green waveform in Chrome’s Extensions menu. Pin it to keep it visible.</li>
 <li>Choose a local English voice and press <b>Read aloud</b>. Close the popup to continue watching. Open it again to stop.</li></ol>
-<h2>New in version 1.8.1</h2>
-<p>You can also watch Viki, iQIYI, WeTV and Bilibili International on bilibili.tv. If Chrome asks for access to these sites, review the request before enabling the update.</p>
+<section id="supported">
+<h2>Supported streaming sites</h2>
+<p>Open a video on one of these websites in desktop Chrome, enable English subtitles and choose <b>Read aloud</b>. The extension works in the browser, not in streaming apps.</p>
+<ul><li><a href="https://www.youtube.com/">YouTube</a> · www.youtube.com</li>
+<li><a href="https://www.netflix.com/">Netflix</a> · www.netflix.com</li>
+<li><a href="https://www.disneyplus.com/">Disney+</a> · www.disneyplus.com</li>
+<li><a href="https://www.crunchyroll.com/">Crunchyroll</a> · www.crunchyroll.com</li>
+<li><a href="https://www.viu.com/">Viu</a> · www.viu.com</li>
+<li><a href="https://www.viki.com/">Rakuten Viki</a> · www.viki.com</li>
+<li><a href="https://www.iq.com/">iQIYI</a> · www.iq.com</li>
+<li><a href="https://wetv.vip/">WeTV</a> · wetv.vip</li>
+<li><a href="https://www.bilibili.tv/">Bilibili International</a> · www.bilibili.tv</li></ul>
+<p>On YouTube, choose English captions or Auto-translate to English when available. On the other eight sites, you can also load a matching subtitle file. Availability varies by title, region and subscription.</p>
+<p><a href="#guide">Setup and voice settings</a> · <a href="#troubleshooting">Troubleshooting</a> · <a href="#changes">Version history</a></p>
+</section>
+<h2 id="guide">Voice settings</h2>
 <p>Choose <b>Preview</b> to hear a sample. Use <b>More voices</b> for setup tips and <b>Refresh voices</b> to check for new voices. Google Natural voices appear when Chrome provides them.</p>
 <p>Automatic uses local speech. Google online voices are off by default. If you allow and select one, Chrome sends each spoken line to Google, including lines from subtitle files. To stop this, select <b>Google online</b> and turn it off.</p>
 <h2>Set the balance</h2>
 <p>Voice speed changes how fast the captions are spoken. Video speed limits playback while the voice is reading. The default is 0.65×. If the next subtitle arrives early, the player may briefly pause.</p>
 <p>Video volume defaults to a quarter of the current level during speech. Choose Voice only for a silent background or No change to keep the soundtrack at its original level.</p>
-<h2>Troubleshooting</h2>
+<h2 id="troubleshooting">Troubleshooting</h2>
 <details open><summary>I see subtitles but hear nothing</summary><p>Reload the video tab after installing or updating. Check that an English speech voice is installed on your device and restart Chrome if needed. Play the video and select Read aloud again. On Crunchyroll, try reselecting the English track. Subtitles that are part of the video image may be unreadable.</p></details>
 <details><summary>Can I use my own subtitles?</summary><p>On supported services other than YouTube, choose a matching English SRT, VTT, ASS or SSA file under 4 MB. Use player captions switches back to the player. Select the correct file for each episode. Files with different opening credits can drift out of sync.</p></details>
 <details><summary>How do I restore the video sound and speed?</summary><p>Choose Stop reading. If you changed the volume during speech, your new setting takes priority. If the extension was removed mid-line, reload the video tab and check the player controls.</p></details>
 <details><summary>Do I need a subscription?</summary><p>Paminaw requires no account. Your streaming service may require its own account or subscription. The extension does not provide access to videos or translate speech.</p></details>
+<section id="changes" aria-labelledby="release-title">
+<h2 id="release-title">What’s new</h2>
+<p>From version 1.8.2, select <b>What’s new</b> in the popup to jump to your version. You can also find the installed version under <b>Details</b> on Chrome’s Manage Extensions page. Updates may reach you at different times.</p>
+<article id="version-1.8.2"><h3>v1.8.2 · Release notes and optional support</h3>
+<p>The popup shows your installed version and links to these notes. Choose <b>Supported sites</b> for the full list and setup guide. <b>Support Paminaw</b> opens PayPal in a new tab for an optional contribution. All features stay free.</p></article>
+<article id="version-1.8.1.1"><h3>v1.8.1.1 · Four more services and voice previews</h3>
+<p>Read subtitles on Rakuten Viki, iQIYI, WeTV and Bilibili International. Preview a voice, refresh the list and find setup tips under More voices. If your saved voice loads late, Paminaw can switch back automatically. Google online voices are optional and off by default. With an online voice selected, Chrome sends spoken lines to Google.</p></article>
+<article id="version-1.4.2"><h3>v1.4.2 · Steadier subtitles on Viu</h3>
+<p>Reduced subtitle jumping when playback slows or pauses to let narration catch up. Improved subtitle detection on Disney+ and added support for Viu.</p></article>
+<article id="version-1.3.0"><h3>v1.3.0 · Subtitle narration</h3>
+<p>Listen to English subtitles on YouTube, Netflix and Crunchyroll. Adjust the voice speed, video speed and background volume during narration.</p></article>
+</section>
 <h2>Report a problem</h2>
 <p>Use the support or developer contact option on the Chrome Web Store listing for <b>Subtitle Reader – Read Aloud by Paminaw</b>. Include your Chrome version, operating system, streaming service and the status shown in the popup. Leave out account details, private links and subtitle files.</p>
 <section class="support" aria-labelledby="support-title">
