@@ -7,7 +7,7 @@ body{max-width:680px;margin:0 auto;padding:48px 24px 80px;background:#f7faf8;col
 <header>Subtitle Reader – Read Aloud by Paminaw</header>
 <main>
 <h1>Privacy policy</h1>
-<small>Updated December 30, 2026 · Version 2.5.0</small>
+<small>Updated December 31, 2026 · Version 3.2.0</small>
 <p><strong>Subtitle Reader reads subtitles aloud using local voices, with English selected by default.</strong> It uses text and playback information to follow the video, adjust speed and volume, and pause or resume playback. No Paminaw account is required.</p>
 <h2>What the extension reads</h2>
 <p>The extension runs on www.disneyplus.com, www.viu.com, www.youtube.com, www.netflix.com, www.viki.com, www.iq.com, wetv.vip, www.bilibili.tv, www.primevideo.com, play.hbomax.com, www.hbomax.com, tv.apple.com, www.crunchyroll.com and static.crunchyroll.com. On Disney+, Viu, Viki, iQIYI, WeTV, Bilibili, Prime Video, HBO Max and Apple TV it reads player controls, active text tracks and visible subtitle elements locally. It checks page locations to identify players and title changes. During reading it uses caption text, selected subtitle files, video timing, playback state, speed and volume. It checks which voices Chrome makes available. It does not record your microphone, video, or screen.</p>
@@ -20,6 +20,12 @@ body{max-width:680px;margin:0 auto;padding:48px 24px 80px;background:#f7faf8;col
 <h2>How Crunchyroll works</h2>
 <p>On Crunchyroll the extension observes player responses as the page loads, even before you select Read aloud. This lets it recognize subtitle files and find an English track in playback information. It can keep subtitle text and the track address in page memory. The address may contain a temporary access token. Text can pass between the episode page and its embedded player through the extension in the same tab.</p>
 <p>When reading is enabled, the extension may request the English subtitle file from the HTTPS address provided by the player on crunchyroll.com, vrv.co or crunchyrollcdn.com, including their subdomains. The content provider receives the requested address, including any query string, your IP address and standard request information. The extension omits cookies and the referring page from this request. The provider may process requests under its own privacy policy.</p>
+<h2>Optional translation and controls</h2>
+<p>Translation is off by default. Chrome’s built-in Translator can download language resources when you prepare a pair. Subtitle translation runs on the device. If you also choose a Google online voice, the spoken translated lines go to Google. Pronunciation dictionary previews use only local voices.</p>
+<p>Chrome stores your player button preference, caption display settings, character names, assigned voices and chosen translation pair locally. Character assignments are included in exported backups. Translation is turned off on restore. The optional player button checks pointer position against the video area while you move the mouse. Paminaw does not record pointer movements. The optional caption overlay places spoken text and, if requested, the original line over the page during narration.</p>
+<h2>Backups and troubleshooting</h2>
+<p>Paminaw remembers the floating bar position and setup notice on this device. Speech timing estimates stay in the tab during reading. A settings backup is a JSON file you save yourself. It includes your local voice preferences and pronunciation entries. Keep the file private. Restoring a backup cannot grant site access, enable online voices or change episode continuation.</p>
+<p>Copy reader check puts a short report on your clipboard only when you request it. It includes your extension version, the built-in site hostname or a generic label, track count, playback and voice status. It excludes page paths, custom site names, voice names, subtitle text and pronunciation entries. Paminaw does not submit the report.</p>
 <h2>Voice settings and speech processing</h2>
 <p>Chrome’s local extension storage saves your online permission, voice, reading speed, video speed and volume preferences. Automatic and local voices process speech on this device. The extension does not upload whole subtitle files. It does not keep a viewing history, operate an analytics service or send personal data to the developer.</p>
 <h2>Optional Google online voices</h2>
