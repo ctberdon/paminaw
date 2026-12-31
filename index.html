@@ -14,15 +14,16 @@
 #changes article:target{background:#e3f5ed;padding:16px;border-radius:12px}
 header a{color:#86f6cd;text-underline-offset:4px}
 </style>
-<header><div><img width="68" height="68" alt="" src="icon.png"><h1>Subtitle Reader</h1><p>Read Aloud by Paminaw</p>With v2.0.0, listen to English subtitles on 12 streaming services and compatible video websites in desktop Chrome.<p><a href="#supported">Supported sites</a> · <a href="#changes">What’s new</a></p></div></header>
+<header><div><img width="68" height="68" alt="" src="icon.png"><h1>Subtitle Reader</h1><p>Read Aloud by Paminaw</p>Listen to subtitles on 12 streaming services and compatible video websites in desktop Chrome.<p><a href="#supported">Supported sites</a> · <a href="#changes">What’s new</a></p></div></header>
 <main>
+<p><strong>Check your version.</strong> This guide covers v2.5.0. If your popup shows v2.0.0, use Settings for timing and filters. Replay, Controls and Settings &amp; help arrive with v2.5.0. <a href="#version-2.0.0">See v2.0.0 features</a>.</p>
 <h2>Start listening</h2>
-<ol><li>Open a video, movie or episode. Choose English subtitles in the player. You can also use English auto-translation where YouTube offers it.</li>
+<ol><li>Open a video, movie or episode. Choose subtitles in the player. English is the default. You can also use English auto-translation where YouTube offers it.</li>
 <li>Click the green waveform in Chrome’s Extensions menu. Pin it to keep it visible.</li>
-<li>Choose a local English voice and press <b>Read aloud</b>. Close the popup to continue watching. Open it again to stop.</li></ol>
+<li>Choose a matching local voice and press <b>Read aloud</b>. Close the popup to continue watching. Open it again to stop.</li></ol>
 <section id="supported">
 <h2>Supported streaming sites</h2>
-<p>Open a video on one of these websites in desktop Chrome, enable English subtitles and choose <b>Read aloud</b>. The extension works in the browser, not in streaming apps.</p>
+<p>Open a video on one of these websites in desktop Chrome, enable subtitles and choose <b>Read aloud</b>. The extension works in the browser, not in streaming apps.</p>
 <ul><li><a href="https://www.youtube.com/">YouTube</a> · www.youtube.com</li>
 <li><a href="https://www.netflix.com/">Netflix</a> · www.netflix.com</li>
 <li><a href="https://www.disneyplus.com/">Disney+</a> · www.disneyplus.com</li>
@@ -40,30 +41,55 @@ header a{color:#86f6cd;text-underline-offset:4px}
 <p><a href="#guide">Setup and voice settings</a> · <a href="#troubleshooting">Troubleshooting</a> · <a href="#changes">Version history</a></p>
 </section>
 <h2 id="other-sites">Use another video website</h2>
-<ol><li>Play a video in a desktop Chrome tab. Enable English captions.</li>
+<ol><li>Play a video in a desktop Chrome tab. Enable captions.</li>
 <li>Open Paminaw, check the website address and choose <b>Enable on this website</b>. Choose <b>Read aloud</b> to begin. Each additional site starts with local speech.</li>
-<li>On later visits open the popup or use the shortcut to start. To remove a site and its preferences, choose <b>Timing &amp; settings → Forget this website</b>.</li></ol>
-<p>This works with standard HTML video players that expose an active caption track in the main page. If no text is detected, load a matching SRT, VTT, ASS or SSA file. Embedded frames, image-only subtitles and proprietary players can limit support.</p>
+<li>On later visits open the popup or use the shortcut to start. To remove a site and its preferences, choose <b>Settings &amp; help → Timing and subtitles → Forget this website</b>.</li></ol>
+<p>Paminaw checks for active subtitle tracks and visible captions in recognized players. It can find some players in open web components and same-origin embedded frames. If another website hosts the player, open the video directly on that site. Choose <b>Settings &amp; help → I can’t hear the voice</b> for a reader check. If no text is detected, load a matching SRT, VTT, ASS or SSA file. Embedded frames, image-only subtitles and proprietary players can limit support.</p>
 <h2 id="guide">Voice settings</h2>
-<p>Choose <b>Preview</b> to hear a sample. Use <b>More voices</b> for setup tips and <b>Refresh voices</b> to check for new voices. Google Natural voices appear when Chrome provides them.</p>
-<p>Automatic uses local speech. Google online voices are off by default. If you allow and select one, Chrome sends each spoken line to Google, including lines from subtitle files. To stop this, select <b>Google online</b> and turn it off.</p>
+<p>Choose <b>Preview</b> to hear a sample. Use <b>Settings &amp; help → Language and voices → More voices</b> for setup tips and <b>Refresh voices</b> to check for new voices. Google Natural voices appear when Chrome provides them.</p>
+<p>Automatic uses local speech. Google online voices are off by default. If you allow and select one, Chrome sends each spoken line to Google, including lines from subtitle files. To stop this, select <b>Settings &amp; help → Language and voices → Google online</b> and turn it off.</p>
 <h2>Set the balance</h2>
 <p>Voice speed changes how fast the captions are spoken. Video speed limits playback while the voice is reading. The default is 0.65×. If the next subtitle arrives early, the player may briefly pause.</p>
 <p>Video volume defaults to a quarter of the current level during speech. Choose Voice only for a silent background or No change to keep the soundtrack at its original level.</p>
-<h2>Timing &amp; settings</h2>
+
+<h2 id="tools">Listening tools</h2>
+<p>Start with <b>Read aloud</b>. Replay and Controls appear while reading. For more control, open <b>Controls</b> while a video plays.</p>
+<ul>
+<li><b>Mute voice</b> keeps the video playing. Unmute to resume at the current subtitles.</li>
+<li>Tap one of the last five lines to hear it again. The list stays in memory and clears on a seek, player replacement or stop.</li>
+<li>Set a sleep timer from 15 to 90 minutes to pause the video and stop narration. Select Off to cancel. Closing the popup is fine. Stopping the reader or leaving the page cancels the timer. Full-page episode continuation is suspended while muted or timed.</li>
+<li>Choose <b>Show controls over the video</b> and drag the six dots to move them. The bar is semi-transparent and fades away after three seconds of inactivity. Move the pointer to bring it back. With the handle focused, arrow keys move the bar and Home resets it. From left to right, the buttons mute or unmute narration, adjust speed and volume, replay the last line, stop reading and hide the bar. Hover over a button for its name. The sliders change settings only for this session. Stop reading to clear temporary changes.</li>
+</ul>
+<p>Pick a specific voice and use the star beside the voice label to pin or unpin it. Favorites appear first for the selected language. You can save up to 30.</p>
+<p>For two speakers, choose a fixed language and a main voice. Open <b>Settings &amp; help → Narration</b> and choose a different local voice under <b>Second speaker voice</b>. Explicit names such as ANA: and BEN: alternate between the two voices. Other speakers reuse these voices. Unlabeled lines use the main voice. Paminaw does not identify people from audio.</p>
+<p>Choose <b>Settings &amp; help → Timing and subtitles → Dialogue only</b> to skip marked lyrics, bracketed sounds and common English promotional captions. Turn it off if lines go missing.</p>
+<p>Open <b>Settings &amp; help → Language and voices</b> to choose the subtitle language. The list depends on the voices Chrome finds on your device. <b>Match subtitles · local</b> uses the track language or estimates the language from text. Short lines may use the previous language or English. Select a specific language if the match is wrong. Paminaw does not translate. Some players, including the Crunchyroll track reader, offer only English to Paminaw.</p>
+<p>Choose <b>Adjust the pace and volume</b> and pick Movie, Anime, K-drama or Original soundtrack. Compare the new values with your current settings. For separate preferences, check <b>Save for this site only</b> before applying. This creates site settings if needed. Undo restores pace and volume. Select <b>Apply preset</b> to switch or <b>Undo preset</b> before leaving this screen to go back. Each preset changes voice speed, video speed and volume. Choose <b>I can’t hear the voice</b> to see the caption source and available voice information without showing dialogue.</p>
+<p>While reading, choose <b>Replay</b> to hear the last spoken line without rewinding. Use Alt+R if assigned or check your shortcut in <b>Settings &amp; help → Timing and subtitles</b>. You can also show Replay and Stop over the player. In native video fullscreen, use the shortcut. Seeking, switching videos or stopping clears the replay list. If you selected an online Google voice, replaying a line may send it to Google again.</p>
+<h2 id="narration">Narration and pronunciation</h2>
+<p>Open <b>Settings &amp; help → Narration</b>. Changes to switches take effect immediately. Choose <b>Save pronunciations</b> to apply edits to your dictionary.</p>
+<ul>
+<li><b>Fast dialogue.</b> Paminaw can raise the speaking rate by up to 15% without going above 1.6×. Choose Smart video speed for automatic slowdown, or keep a fixed speed limit.</li>
+<li><b>Sentence fragments.</b> Paminaw pairs short, closely timed phrases and briefly waits for likely continuations. Turn this off if speech feels late. Brief redraws are filtered automatically.</li>
+<li><b>Volume.</b> The soundtrack fades down and back up during normal playback. Stop reading, pauses and seeking restore your settings immediately. Changes you make to the volume take priority.</li>
+<li><b>Next episode.</b> Turn this on to keep listening when another title plays in the same tab on the same built-in site. Paminaw does not press Next or start a video. If the site loads a new page, the previous player must have signaled the end and the new page must open within one minute. Embedded players may need a manual restart. Load a new subtitle file for each episode.</li>
+<li><b>Pronunciation.</b> Add up to 100 entries such as <b>Siobhan = Shi-vawn</b>. Matching ignores capitalization and respects word boundaries. Remove a line and save to delete an entry. The dictionary stays on your device. If you choose Google online speech, Google receives the spoken wording including replacements.</li>
+</ul>
+<h2>Settings</h2>
 <p>Choose <b>Smart</b> under video speed for less slowdown on short lines and more time for longer ones. Paminaw estimates speaking time from the word count and voice speed, and uses cue timing when available.</p>
 <p>Move <b>Narration timing</b> toward Earlier if speech is late, or Later if speech starts too soon. Adjust up to five seconds in quarter-second steps. Earlier timing requires upcoming cues from a file or player track. On-screen captions can only be delayed. Reset returns to zero.</p>
 <p>Enable separate settings before changing a built-in site’s voice, speed, volume, timing or filters. Turn the option off to use the shared defaults again. Additional sites always have separate settings. Permission for Google online voices applies across sites.</p>
 <p>Sound filtering skips common cues such as [Applause]. The English filter uses track information and Chrome’s language estimates. If a line is skipped incorrectly, turn off the corresponding filter. Paminaw does not translate dialogue.</p>
 <p>Start or stop reading with Ctrl+Shift+Y (Command+Shift+Y on Mac) when assigned. Check the popup for your shortcut or enter <b>chrome://extensions/shortcuts</b> in Chrome to change it.</p>
 <h2 id="troubleshooting">Troubleshooting</h2>
-<details open><summary>I see subtitles but hear nothing</summary><p>Reload the video tab after installing or updating. Check that an English speech voice is installed on your device and restart Chrome if needed. Play the video and select Read aloud again. On Crunchyroll, try reselecting the English track. Subtitles that are part of the video image may be unreadable.</p></details>
-<details><summary>Can I use my own subtitles?</summary><p>On supported services other than YouTube, choose a matching English SRT, VTT, ASS or SSA file under 4 MB. Use player captions switches back to the player. Select the correct file for each episode. Files with different opening credits can drift out of sync.</p></details>
+<details open><summary>I see subtitles but hear nothing</summary><p>Reload the video tab after installing or updating. Check that a matching speech voice is installed on your device and restart Chrome if needed. Play the video and select Read aloud again. On Crunchyroll, try reselecting the English track. Subtitles that are part of the video image may be unreadable.</p></details>
+<details><summary>Can I use my own subtitles?</summary><p>On supported services other than YouTube, choose a matching SRT, VTT, ASS or SSA file under 4 MB. Use player captions switches back to the player. Select the correct file for each episode. Files with different opening credits can drift out of sync.</p></details>
 <details><summary>How do I restore the video sound and speed?</summary><p>Choose Stop reading. If you changed the volume during speech, your new setting takes priority. If the extension was removed mid-line, reload the video tab and check the player controls.</p></details>
 <details><summary>Do I need a subscription?</summary><p>Paminaw requires no account. Your streaming service may require its own account or subscription. The extension does not provide access to videos or translate speech.</p></details>
 <section id="changes" aria-labelledby="release-title">
 <h2 id="release-title">What’s new</h2>
 <p>From version 2.0.0, select <b>What’s new</b> in the popup to jump to your version. You can also find the installed version under <b>Details</b> on Chrome’s Manage Extensions page. Updates may reach you at different times.</p>
+<article id="version-2.5.0"><h3>v2.5.0 · Listening controls and voices</h3><p>Move the floating controls by dragging the six dots. Settings and help now share one menu. On sites you enable, Paminaw can recognize more caption layouts and explain when an embedded player is inaccessible. Replay five recent lines, mute the reader and set a sleep timer. Pin favorite voices, use a second voice for labeled speakers and skip common distractions. Adjust speed and volume over the video. The reader adapts to consecutive fast lines and reconnects when the player reloads within the page.</p><p>Replay the last line, match a local voice to your subtitles, choose a preset or check why the reader is silent. Floating controls are optional. The popup follows your system’s dark mode. <a href="#tools">Explore listening tools</a>.</p><p>Adjust speech for busy scenes, join short phrases, reduce repeated captions and fade the soundtrack. Teach the voice how to say names and optionally keep listening across episodes. <a href="#narration">Explore narration settings</a>.</p></article>
 <article id="version-2.0.0"><h3>v2.0.0 · More players and smarter timing</h3>
 <p>Read English subtitles on Prime Video, Apple TV and HBO Max. <a href="#other-sites">Enable other video websites</a> individually. Try Smart speed, adjust narration timing, save site settings and use a keyboard shortcut. Sound cue and language filters help keep the focus on dialogue.</p>
 <p>The popup shows your installed version and links to these notes. Choose <b>Supported sites</b> for the full list and setup guide. <b>Support Paminaw</b> opens PayPal in a new tab for an optional contribution. All features stay free.</p></article>
